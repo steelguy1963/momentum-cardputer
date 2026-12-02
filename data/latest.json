@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01T08:04:45+09:00",
-  "evaluation_date": "2026-12-01",
-  "previous_evaluation_date": "2026-11-01",
+  "generated_at": "2026-12-02T16:30:58+09:00",
+  "evaluation_date": "2026-12-02",
+  "previous_evaluation_date": "2026-11-02",
   "items": [
     {
       "rank": 1,
@@ -13,7 +13,7 @@
       "rank": 2,
       "ticker": "VOO",
       "name": "VOO",
-      "previous_rank": 3
+      "previous_rank": 4
     },
     {
       "rank": 3,
