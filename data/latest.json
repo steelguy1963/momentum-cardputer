@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-12T12:00:22+09:00",
-  "evaluation_date": "2026-12-12",
-  "previous_evaluation_date": "2026-11-12",
+  "generated_at": "2026-12-13T10:45:59+09:00",
+  "evaluation_date": "2026-12-13",
+  "previous_evaluation_date": "2026-11-13",
   "items": [
     {
       "rank": 1,
-      "ticker": "VTWO",
-      "name": "R2000",
-      "previous_rank": 5
-    },
-    {
-      "rank": 2,
       "ticker": "VOO",
       "name": "VOO",
       "previous_rank": 3
+    },
+    {
+      "rank": 2,
+      "ticker": "VTWO",
+      "name": "R2000",
+      "previous_rank": 5
     },
     {
       "rank": 3,
