@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-14T10:32:14+09:00",
-  "evaluation_date": "2026-12-14",
-  "previous_evaluation_date": "2026-11-14",
+  "generated_at": "2026-12-15T16:16:54+09:00",
+  "evaluation_date": "2026-12-15",
+  "previous_evaluation_date": "2026-11-15",
   "items": [
     {
       "rank": 1,
@@ -11,15 +11,15 @@
     },
     {
       "rank": 2,
-      "ticker": "VTWO",
-      "name": "R2000",
-      "previous_rank": 5
-    },
-    {
-      "rank": 3,
       "ticker": "1306.T",
       "name": "TOPIX",
       "previous_rank": 2
+    },
+    {
+      "rank": 3,
+      "ticker": "VTWO",
+      "name": "R2000",
+      "previous_rank": 5
     },
     {
       "rank": 4,
