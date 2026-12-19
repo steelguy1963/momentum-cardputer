@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T01:02:00+09:00",
-  "evaluation_date": "2026-12-19",
-  "previous_evaluation_date": "2026-11-19",
+  "generated_at": "2026-12-20T00:20:12+09:00",
+  "evaluation_date": "2026-12-20",
+  "previous_evaluation_date": "2026-11-20",
   "items": [
     {
       "rank": 1,
-      "ticker": "VOO",
-      "name": "VOO",
-      "previous_rank": 2
+      "ticker": "INDA",
+      "name": "INDIA",
+      "previous_rank": 8
     },
     {
       "rank": 2,
@@ -17,15 +17,15 @@
     },
     {
       "rank": 3,
-      "ticker": "VTWO",
-      "name": "R2000",
-      "previous_rank": 5
+      "ticker": "102110.KS",
+      "name": "K200",
+      "previous_rank": 3
     },
     {
       "rank": 4,
-      "ticker": "FEZ",
-      "name": "EU50",
-      "previous_rank": 6
+      "ticker": "VTWO",
+      "name": "R2000",
+      "previous_rank": 5
     }
   ]
 }
