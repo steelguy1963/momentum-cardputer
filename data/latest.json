@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T04:39:09+09:00",
-  "evaluation_date": "2026-12-22",
-  "previous_evaluation_date": "2026-11-22",
+  "generated_at": "2026-12-23T02:22:23+09:00",
+  "evaluation_date": "2026-12-23",
+  "previous_evaluation_date": "2026-11-23",
   "items": [
     {
       "rank": 1,
@@ -19,7 +19,7 @@
       "rank": 3,
       "ticker": "102110.KS",
       "name": "K200",
-      "previous_rank": 3
+      "previous_rank": 4
     },
     {
       "rank": 4,
