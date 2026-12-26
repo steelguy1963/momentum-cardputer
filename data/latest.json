@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-26T02:00:27+09:00",
-  "evaluation_date": "2026-12-26",
-  "previous_evaluation_date": "2026-11-26",
+  "generated_at": "2026-12-27T00:59:32+09:00",
+  "evaluation_date": "2026-12-27",
+  "previous_evaluation_date": "2026-11-27",
   "items": [
     {
       "rank": 1,
-      "ticker": "INDA",
-      "name": "INDIA",
-      "previous_rank": 8
-    },
-    {
-      "rank": 2,
       "ticker": "1306.T",
       "name": "TOPIX",
       "previous_rank": 1
     },
     {
+      "rank": 2,
+      "ticker": "INDA",
+      "name": "INDIA",
+      "previous_rank": 8
+    },
+    {
       "rank": 3,
-      "ticker": "102110.KS",
-      "name": "K200",
-      "previous_rank": 4
+      "ticker": "VTWO",
+      "name": "R2000",
+      "previous_rank": 5
     },
     {
       "rank": 4,
